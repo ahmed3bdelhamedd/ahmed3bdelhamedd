@@ -1,82 +1,72 @@
-
 <div align="center">
 
-# Hi, I'm Ahmed Abdelhamid Mohamed 👋
+# 👋 أهلاً بك، أنا أحمد عبد الحميد | Hi, I'm Ahmed Abdelhamed
 
-### Business Information Systems Student | Digital Creative Specialist | Co-Founder
+### **Where Finance, Data, Technology & Creative Design Meet**
+### **حيث تلتقي المالية، تحليل البيانات، نظم الأعمال، والتصميم الإبداعي**
 
-<p>
-  <a href="https://www.linkedin.com/in/ahmed3bdelhamed/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://ahmedabdelhamed.com">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-ahmedabdelhamed.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.ahmedabdelhamed.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Abdelhamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed3bdelhamed/)
+[![Behance](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/ahmedabdelhamed14)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-01116512028-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201116512028)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@ahmedabdelhamed.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+### ✨ من أنا | About Me
 
-I'm a **Business Information Systems student at Future Academy**, expected to graduate in July 2027.
+أنا **أحمد عبد الحميد**، طالب نظم معلومات الأعمال (**Business Information Systems**) وأخصائي يجمع بين **التحليل المالي، أنظمة تخطيط موارد المؤسسات (SAP FICO)، تحليل البيانات، وتطوير الويب والتصميم الإبداعي**. 
 
-I'm passionate about combining **business, finance, technology, and creativity** to build meaningful digital solutions.
+أؤمن بأن القيمة الحقيقية لا تأتي من الأرقام وحدها ولا من التصميم وحده، بل من دمج **دقة المحاسبة والتحليل المالي** مع **قوة التكنولوجيا والهوية البصرية** لبناء أنظمة وتقارير ومنتجات رقمية تصنع فرقًا ملموسًا.
 
-- 🎓 Studying Business Information Systems.
-- 🚀 Co-Founder at **Smart Career Hub**.
-- 🎨 Digital Creative Specialist at **TO-BIM**.
-- 🏦 Interested in Banking, Finance, and Financial Analysis.
-- 📊 Exploring Data Analysis and Microsoft Power BI.
-- 💻 Interested in Web Development and Digital Transformation.
-- 📚 Building educational content and helping others grow professionally.
 
-## 💼 Experience & Activities
+---
 
-- **Smart Career Hub** — Co-Founder
-- **TO-BIM** — Digital Creative Specialist
-- **CIB Egypt** — Previous Personal Banking Experience
-- **Ahl Masr Burns Hospital** — Financial Administration Intern
+### 🚀 محطات وخبرات بارزة | Highlights & Impact
 
-## 🛠️ Skills & Interests
+- 💼 **المالية وERP (SAP FICO):** خبرة عملية في التحليل المالي والعمليات المحاسبية داخل بيئة **SAP FICO** (الأستاذ العام GL، الحسابات الدائنة AP، الحسابات المدينة AR، حسابات البنوك، الموردين، وضريبة الخصم والتحصيل) إلى جانب التدريب المصرفي في **CIB Egypt** و**بنك مصر**.
+- 📊 **ذكاء الأعمال والبيانات (Data & BI):** تحويل البيانات المعقدة إلى لوحات تحكم تفاعلية وتقارير واضحة باستخدام **Power BI، Tableau، SQL، Microsoft Access، وAdvanced Excel**.
+- 🎓 **ريادة التعليم والمبادرات:**
+  - مؤسس **أكاديمية أحمد عبد الحميد (Ahmed Abdelhamed Academy)** لتقديم كورسات عملية في الإكسل وتحليل البيانات وبناء الهوية المهنية.
+  - شريك مؤسس في **Smart Career Hub** لدعم المسار المهني للشباب.
+  - قائد العلاقات العامة وعضو الفريق الأساسي في **GDG On Campus Future Academy**، ورئيس اللجنة الاجتماعية باتحاد الطلاب.
+- 🎨 **التصميم الإبداعي وتطوير الويب:** أخصائي إبداعي رقمي في **TO-BIM**، أقوم بتطوير المنصات الإلكترونية، تصميم واجهات وتجربة المستخدم (**UI/UX**)، وإنتاج الموشن جرافيك والهويات البصرية.
 
-<p>
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SAP%20FICO-0FA3E0?style=flat-square&logo=sap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Business%20Analysis-6C63FF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Financial%20Analysis-008577?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Web%20Development-333333?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Graphic%20Design-E4405F?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Motion%20Graphics-8A2BE2?style=flat-square"/>
-</p>
+---
 
-## 🎯 Current Goals
+### 🛠️ المهارات والأدوات | Tech & Finance Stack
 
-- Strengthen my skills in Data Analysis and Business Intelligence.
-- Develop practical projects combining business and technology.
-- Expand my knowledge of finance, accounting, and ERP systems.
-- Build digital products and educational experiences.
-- Grow as a professional and help others achieve their career goals.
+| المجال | الأدوات والتقنيات |
+| :--- | :--- |
+| **📊 البيانات وذكاء الأعمال** | `Power BI` `Tableau` `SQL` `Microsoft Access` `Advanced Excel` `Data Cleaning & Validation` |
+| **💰 المالية وأنظمة ERP** | `SAP FICO` `Oracle` `Financial Analysis` `GL / AP / AR` `Bank Accounting` `Audit & Compliance` |
+| **💻 تطوير الويب والأتمتة** | `HTML5` `CSS3` `Tailwind CSS` `JavaScript` `PHP` `MySQL` `cPanel` `GitHub` |
+| **🎨 التصميم والمحتوى المرئي** | `UI/UX Design` `Graphic Design` `Motion Graphics` `Visual Identity` `Branding` |
 
-## 🤝 Let's Connect
+---
 
-I'm always open to connecting with professionals, collaborating on projects,
-and exploring opportunities in business, finance, and technology.
+### 🌐 منصاتي وأعمالي | Featured Platforms
 
-📩 **Email:** info@ahmedabdelhamed.com
+- 🌍 **الموقع الشخصي والبورتفوليو:** [ahmedabdelhamed.com](https://www.ahmedabdelhamed.com/)
+- 🎯 **كورسي التدريبي (*LinkedIn Growth Engine 2026: From Profile to Placement*):** [ابدأ رحلتك الآن](https://couesese.ahmedabdelhamed.com/course?slug=linkedin-growth-engine-2026-from-profile-to-placement)
+- 🚀 **منصة Smart Career Hub:** [smartcareerhub.ahmedabdelhamed.com](https://smartcareerhub.ahmedabdelhamed.com/)
+- 🎨 **معرض أعمال التصميم:** [Behance Portfolio](https://www.behance.net/ahmedabdelhamed14)
 
-🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ahmed3bdelhamed/)
+---
 
-🌐 **Portfolio:** [ahmedabdelhamed.com](https://ahmedabdelhamed.com)
+### 📬 تواصل معي مباشرة | Let's Connect
+
+يسعدني دائمًا التواصل لمناقشة فرص العمل، التعاون في المشاريع، أو الاستشارات في مجالات التحليل المالي، البيانات، والحلول الرقمية:
+
+- 💼 **LinkedIn:** [linkedin.com/in/ahmed3bdelhamed](https://www.linkedin.com/in/ahmed3bdelhamed/)
+- 📱 **واتساب / هاتف:** [`01116512028`](https://wa.me/201116512028)
+- 🌐 **الموقع الإلكتروني:** [ahmedabdelhamed.com](https://www.ahmedabdelhamed.com/)
+- 📍 **الموقع:** القاهرة، مصر (Cairo, Egypt)
 
 ---
 
 <div align="center">
-
-### "From Learning to Building, From Ideas to Impact."
-
-⭐ Thanks for visiting my profile!
-
+  <sub>✨ Crafted with precision across Finance, Data & Design · © 2026 Ahmed Abdelhamed</sub>
 </div>
