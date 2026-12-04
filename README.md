@@ -1,9 +1,16 @@
 <div align="center">
 
-# 👋 أهلاً بك، أنا أحمد عبد الحميد | Hi, I'm Ahmed Abdelhamed
+<!-- بانر علوي متحرك -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f172a,100:0ea5e9&height=210&section=header&text=Ahmed%20Abdelhamed&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hi%2C%20I'm%20Ahmed%20Abdelhamed%20%F0%9F%91%8B&descAlignY=60&descSize=18" width="100%" />
 
-### **Where Finance, Data, Technology & Creative Design Meet**
-### **حيث تلتقي المالية، تحليل البيانات، نظم الأعمال، والتصميم الإبداعي**
+<!-- نص متحرك (Typing Effect) -->
+<a href="https://www.ahmedabdelhamed.com/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=780&lines=Where+Finance%2C+Data%2C+Technology+%26+Creative+Design+Meet;SAP+FICO+%7C+Business+Intelligence+%7C+Full-Stack+Web+%7C+UI%2FUX;Founder+of+Ahmed+Abdelhamed+Academy+%26+Smart+Career+Hub" alt="Typing SVG" />
+</a>
+
+### **أهلاً بك، أنا أحمد عبد الحميد — حيث تلتقي المالية، تحليل البيانات، نظم الأعمال، والتصميم الإبداعي**
+
+<br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahmedabdelhamed.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.ahmedabdelhamed.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Abdelhamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed3bdelhamed/)
@@ -20,7 +27,6 @@
 أنا **أحمد عبد الحميد**، طالب نظم معلومات الأعمال (**Business Information Systems**) وأخصائي يجمع بين **التحليل المالي، أنظمة تخطيط موارد المؤسسات (SAP FICO)، تحليل البيانات، وتطوير الويب والتصميم الإبداعي**. 
 
 أؤمن بأن القيمة الحقيقية لا تأتي من الأرقام وحدها ولا من التصميم وحده، بل من دمج **دقة المحاسبة والتحليل المالي** مع **قوة التكنولوجيا والهوية البصرية** لبناء أنظمة وتقارير ومنتجات رقمية تصنع فرقًا ملموسًا.
-
 
 ---
 
@@ -69,4 +75,7 @@
 
 <div align="center">
   <sub>✨ Crafted with precision across Finance, Data & Design · © 2026 Ahmed Abdelhamed</sub>
+  <br/><br/>
+  <!-- تذييل سفلي متحرك -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:0f172a,100:0d1117&height=110&section=footer" width="100%" />
 </div>
