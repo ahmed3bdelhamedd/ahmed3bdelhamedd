@@ -1,133 +1,162 @@
-<svg width="100%" height="260" viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16" />
-      <stop offset="50%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#090d16" />
-    </linearGradient>
+<div align="center">
 
-    
-    <linearGradient id="accentBlue" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="100%" stop-color="#818cf8" />
-    </linearGradient>
-    <linearGradient id="accentGreen" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#059669" />
-      <stop offset="100%" stop-color="#34d399" />
-    </linearGradient>
-    <linearGradient id="accentPink" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f472b6" />
-      <stop offset="100%" stop-color="#a855f7" />
-    </linearGradient>
+<!-- Animated Interactive Hero Banner -->
+<a href="https://www.ahmedabdelhamed.com/">
+  <img src="./hero.svg" alt="Ahmed Abdelhamed — Finance, Data, Code & Design" width="100%" />
+</a>
 
-    
-    <radialGradient id="glowLeft" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowCenter" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowRight" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.2" />
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
-    </radialGradient>
+<br/>
 
-    
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.5" />
-    </pattern>
-  </defs>
+<!-- Typing Animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Where+Finance%2C+Data%2C+Technology+%26+Creative+Design+Meet;SAP+FICO+%E2%80%A2+Power+BI+%E2%80%A2+Full-Stack+Web+%E2%80%A2+Motion+%26+UI%2FUX;Founder+of+Ahmed+Abdelhamed+Academy+%26+Smart+Career+Hub" alt="Typing SVG" />
 
-  
-  <rect width="900" height="260" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5" />
-  <rect width="900" height="260" rx="18" fill="url(#grid)" />
+<!-- Quick Connect Badges -->
+<p>
+  <a href="https://www.ahmedabdelhamed.com/"><img src="https://img.shields.io/badge/Portfolio-ahmedabdelhamed.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ahmed3bdelhamed/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.behance.net/ahmedabdelhamed14"><img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" /></a>
+  <a href="https://wa.me/201116512028"><img src="https://img.shields.io/badge/WhatsApp-01116512028-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="mailto:info@ahmedabdelhamed.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-  
-  <circle cx="140" cy="130" r="130" fill="url(#glowLeft)">
-    <animate attributeName="r" values="110;145;110" dur="6s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="450" cy="120" r="160" fill="url(#glowCenter)">
-    <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="760" cy="130" r="130" fill="url(#glowRight)">
-    <animate attributeName="r" values="140;110;140" dur="7s" repeatCount="indefinite" />
-  </circle>
+</div>
 
-  
-  <g transform="translate(45, 72)">
-    <rect width="120" height="115" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
-    <text x="60" y="22" text-anchor="middle" fill="#34d399" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="10" font-weight="700" letter-spacing="1">FINANCE &amp; BI</text>
+<br/>
 
-    
-    <rect x="20" y="75" width="14" height="25" rx="3" fill="url(#accentGreen)">
-      <animate attributeName="height" values="20;42;20" dur="3s" repeatCount="indefinite" />
-      <animate attributeName="y" values="80;58;80" dur="3s" repeatCount="indefinite" />
-    </rect>
-    <rect x="42" y="60" width="14" height="40" rx="3" fill="url(#accentGreen)">
-      <animate attributeName="height" values="45;25;45" dur="3.4s" repeatCount="indefinite" />
-      <animate attributeName="y" values="55;75;55" dur="3.4s" repeatCount="indefinite" />
-    </rect>
-    <rect x="64" y="45" width="14" height="55" rx="3" fill="url(#accentGreen)">
-      <animate attributeName="height" values="35;58;35" dur="2.8s" repeatCount="indefinite" />
-      <animate attributeName="y" values="65;42;65" dur="2.8s" repeatCount="indefinite" />
-    </rect>
-    <rect x="86" y="38" width="14" height="62" rx="3" fill="url(#accentGreen)">
-      <animate attributeName="height" values="55;32;55" dur="3.8s" repeatCount="indefinite" />
-      <animate attributeName="y" values="45;68;45" dur="3.8s" repeatCount="indefinite" />
-    </rect>
-  </g>
+---
 
-  
-  <g transform="translate(735, 72)">
-    <rect width="120" height="115" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1" />
-    <text x="60" y="22" text-anchor="middle" fill="#e879f9" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="10" font-weight="700" letter-spacing="1">DESIGN &amp; UI</text>
+## ✨ About Me
 
-    
-    <path d="M 20 82 Q 60 30 100 82" fill="none" stroke="url(#accentPink)" stroke-width="2.5" stroke-dasharray="120" stroke-dashoffset="120">
-      <animate attributeName="stroke-dashoffset" values="120;0;120" dur="4s" repeatCount="indefinite" />
-    </path>
-    
-    <line x1="20" y1="82" x2="60" y2="42" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,3" />
-    <line x1="100" y1="82" x2="60" y2="42" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3,3" />
-    
-    <circle cx="20" cy="82" r="4" fill="#f472b6" />
-    <circle cx="100" cy="82" r="4" fill="#a855f7" />
-    <rect x="56" y="38" width="8" height="8" rx="1.5" fill="#ffffff" stroke="#a855f7" stroke-width="1.5">
-      <animate attributeName="y" values="36;48;36" dur="4s" repeatCount="indefinite" />
-    </rect>
-  </g>
+I'm **Ahmed Abdelhamed**, a **Business Information Systems (BIS)** student and multidisciplinary specialist bridging **Financial Analysis & ERP Systems (SAP FICO)**, **Business Intelligence & Data Analytics**, and **Full-Stack Web Development & Creative Design**.
 
-  
-  <g transform="translate(450, 0)">
-    
-    <rect x="-85" y="28" width="170" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
-    <text x="0" y="44" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700">
-      &lt;Code /&gt; • SAP • UI/UX
-      <animate attributeName="opacity" values="0.7;1;0.7" dur="2.5s" repeatCount="indefinite" />
-    </text>
+> **My Philosophy:** Real value doesn't come from numbers alone or design alone—it comes from combining **financial precision** with **modern technology and visual identity** to build systems, dashboards, and digital products that make a measurable impact.
 
-    
-    <text x="0" y="102" text-anchor="middle" fill="#ffffff" font-family="&#39;Segoe UI&#39;, Tahoma, Arial, sans-serif" font-size="36" font-weight="800">
-      Ahmed Abdelhamed
-    </text>
-    <text x="0" y="134" text-anchor="middle" fill="url(#accentBlue)" font-family="&#39;Segoe UI&#39;, Tahoma, Arial, sans-serif" font-size="18" font-weight="700">
-      أحمد عبد الحميد — Finance • Data • Code • Design
-    </text>
+<br/>
 
-    
-    <rect x="-195" y="162" width="390" height="36" rx="10" fill="#020617" stroke="#334155" stroke-width="1" />
-    <circle cx="-177" cy="180" r="4" fill="#ef4444" />
-    <circle cx="-163" cy="180" r="4" fill="#eab308" />
-    <circle cx="-149" cy="180" r="4" fill="#22c55e" />
-    <text x="-132" y="184" fill="#94a3b8" font-family="monospace" font-size="12">
-      const impact = Finance + Data + Code + Design;
-    </text>
-    
-    <rect x="176" y="172" width="7" height="15" fill="#38bdf8">
-      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite" />
-    </rect>
-  </g>
-</svg>
+---
+
+## 🚀 Highlights & Impact
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 Finance & ERP Systems</h3>
+      Hands-on experience in financial analysis and accounting operations within <b>SAP FICO</b> (General Ledger <code>GL</code>, Accounts Payable <code>AP</code>, Accounts Receivable <code>AR</code>, Bank Accounting, Vendor Management, and Withholding Tax), alongside banking internships at <b>CIB Egypt</b> and <b>Banque Misr</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Business Intelligence & Data</h3>
+      Transforming complex datasets into interactive dashboards and actionable executive reports using <b>Power BI, Tableau, SQL, Microsoft Access, and Advanced Excel</b>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Web Development & Creative Design</h3>
+      Digital Creative Specialist at <b>TO-BIM</b>; building web platforms, crafting <b>UI/UX</b> interfaces, and producing motion graphics and brand visual identities.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Education & Community Leadership</h3>
+      ▪️ Founder of <b>Ahmed Abdelhamed Academy</b> for practical training.<br/>
+      ▪️ Co-Founder of <b>Smart Career Hub</b>.<br/>
+      ▪️ PR Leader & Core Team Member at <b>GDG On Campus Future Academy</b>, and Head of the Social Committee at the Student Union.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+## 🛠️ Tech, Finance & Design Stack
+
+<div align="center">
+
+#### 💰 Finance & ERP
+![SAP FICO](https://img.shields.io/badge/SAP_FICO-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Financial Analysis](https://img.shields.io/badge/Financial_Analysis-10B981?style=for-the-badge)
+![GL AP AR](https://img.shields.io/badge/GL_%2F_AP_%2F_AR-059669?style=for-the-badge)
+![Audit](https://img.shields.io/badge/Audit_%26_Compliance-047857?style=for-the-badge)
+
+#### 📊 Data & Business Intelligence
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MS Access](https://img.shields.io/badge/MS_Access-A4373A?style=for-the-badge)
+
+#### 💻 Web Development & Automation
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
+
+#### 🎨 Design & Visual Content
+![UI/UX](https://img.shields.io/badge/UI%2FUX_Design-A855F7?style=for-the-badge)
+![Illustrator](https://img.shields.io/badge/Graphic_Design-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![Motion Graphics](https://img.shields.io/badge/Motion_Graphics-EC4899?style=for-the-badge)
+![Visual Identity](https://img.shields.io/badge/Visual_Identity-6366F1?style=for-the-badge)
+
+</div>
+
+<br/>
+
+---
+
+## 🌐 Featured Platforms & Work
+
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <b>🌍 Personal Portfolio</b><br/>
+      Showcase of my projects, systems, and digital work.<br/>
+      <a href="https://www.ahmedabdelhamed.com/">🔗 Visit Website → ahmedabdelhamed.com</a>
+    </td>
+    <td width="50%">
+      <b>🎯 LinkedIn Growth Engine 2026</b><br/>
+      My training course (<i>From Profile to Placement</i>).<br/>
+      <a href="https://couesese.ahmedabdelhamed.com/course?slug=linkedin-growth-engine-2026-from-profile-to-placement">🔗 Start Learning Now</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>🚀 Smart Career Hub</b><br/>
+      Youth career development & learning platform.<br/>
+      <a href="https://smartcareerhub.ahmedabdelhamed.com/">🔗 Explore Platform</a>
+    </td>
+    <td width="50%">
+      <b>🎨 Design Portfolio</b><br/>
+      Brand identities, social media visuals, and motion graphics.<br/>
+      <a href="https://www.behance.net/ahmedabdelhamed14">🔗 View on Behance</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+<div align="center">
+
+## 📬 Let's Connect
+
+Always open to discussing new opportunities, project collaborations, or consultations in financial analysis, data analytics, and digital solutions.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed3bdelhamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed3bdelhamed/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-01116512028-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201116512028)
+[![Website](https://img.shields.io/badge/Website-ahmedabdelhamed.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.ahmedabdelhamed.com/)
+[![Location](https://img.shields.io/badge/Location-Cairo%2C%20Egypt-1E293B?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+
+<br/><br/>
+
+<sub>✨ Crafted with precision across Finance, Data & Design · © 2026 Ahmed Abdelhamed</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:0ea5e9&height=100&section=footer" width="100%" />
+
+</div>
